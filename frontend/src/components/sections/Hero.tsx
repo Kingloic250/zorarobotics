@@ -78,7 +78,8 @@ export const Hero = () => {
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
+          poster="/images/hero-poster.webp"
           className="w-full h-full object-cover opacity-40"
         >
           <source src="/videos/adibot-bg.mp4" type="video/mp4" />

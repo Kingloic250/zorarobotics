@@ -6,7 +6,7 @@ import { useLanguage } from '../../context/LanguageContext';
 
 export const ContactSection = () => {
   const { language } = useLanguage();
-  const [formData, setFormData] = useState({ name: '', email: '', organization: '', sector: '', message: '' });
+  const [formData, setFormData] = useState({ name: '', email: '', organization: '', sector: '', message: '', botcheck: '' });
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
 
   const content = {
@@ -68,8 +68,7 @@ export const ContactSection = () => {
     if (!formData.name || !formData.email || !formData.message) return;
     setStatus('sending');
     try {
-      const base = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
-      const res = await fetch(`${base}/api/contact`, {
+      const res = await fetch(import.meta.env.VITE_CONTACT_API_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
@@ -77,7 +76,7 @@ export const ContactSection = () => {
       const data = await res.json();
       if (data.success) {
         setStatus('success');
-        setFormData({ name: '', email: '', organization: '', sector: '', message: '' });
+        setFormData({ name: '', email: '', organization: '', sector: '', message: '', botcheck: '' });
       } else {
         setStatus('error');
       }
@@ -180,6 +179,10 @@ export const ContactSection = () => {
             className="p-8 lg:p-12 glass-panel shadow-2xl relative rounded-sm border-border"
           >
             <form onSubmit={handleSubmit} className="space-y-6">
+              <input
+                type="text" name="botcheck" value={formData.botcheck} onChange={handleChange}
+                tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden"
+              />
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <label className="text-[10px] font-mono uppercase tracking-widest text-accent font-bold ml-1">{c.formName}</label>
