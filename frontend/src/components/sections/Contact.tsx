@@ -16,7 +16,7 @@ export const ContactSection = () => {
       title2: 'ROBOTICS PROJECT WITH US ',
       description: 'Whether you are looking to automate a single facility or deploy a robotics ecosystem across Africa, our team is ready to help.',
       emailLabel: 'Email Us',
-      email: 'zorarobotics@gmail.com',
+      email: 'inforwanda@zorarobotics.com',
       phoneLabel: 'Call Us',
       phone: '+250 788 303 027',
       addressLabel: 'Visit Our Lab',
