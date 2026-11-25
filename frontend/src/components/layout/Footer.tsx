@@ -90,8 +90,8 @@ export const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="mailto:zorarobotics@gmail.com" className="text-muted-fg hover:text-accent transition-colors text-[10px] font-mono tracking-widest">
-                  zorarobotics@gmail.com
+                <a href="mailto:inforwanda@zoraroboticsltd.com" className="text-muted-fg hover:text-accent transition-colors text-[10px] font-mono tracking-widest">
+                  inforwanda@zoraroboticsltd.com
                 </a>
               </li>
             </ul>
