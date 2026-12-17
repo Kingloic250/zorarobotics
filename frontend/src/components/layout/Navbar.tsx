@@ -78,7 +78,7 @@ Zora Robotics
               <span
                 className={cn(
                   'flex items-center gap-1 text-[10px] font-mono font-medium tracking-widest transition-colors cursor-pointer uppercase',
-                  location.pathname.startsWith('/about') || location.pathname.startsWith('/journey') || location.pathname.startsWith('/programs')
+                  location.pathname.startsWith('/about') || location.pathname.startsWith('/programs')
                     ? 'text-accent'
                     : 'text-muted hover:text-accent'
                 )}
@@ -103,16 +103,6 @@ Zora Robotics
                       )}
                     >
                       {language === 'en' ? 'About Us' : 'À Propos'}
-                    </Link>
-                    <Link
-                      to="/journey"
-                      onClick={() => setAboutOpen(false)}
-                      className={cn(
-                        'block px-4 py-2 text-[10px] font-mono tracking-widest uppercase transition-colors',
-                        location.pathname === '/journey' ? 'text-accent' : 'text-muted hover:text-accent hover:bg-accent/10'
-                      )}
-                    >
-                      {language === 'en' ? 'Our Journey' : 'Notre Parcours'}
                     </Link>
                     <Link
                       to="/programs"
@@ -205,7 +195,7 @@ Zora Robotics
               onClick={() => setAboutOpen(!aboutOpen)}
               className={cn(
                 'flex items-center gap-2 text-lg font-medium transition-colors cursor-pointer uppercase tracking-widest w-full text-left',
-                location.pathname.startsWith('/about') || location.pathname.startsWith('/journey') || location.pathname.startsWith('/programs') ? 'text-accent' : 'text-foreground/70 hover:text-foreground'
+                location.pathname.startsWith('/about') || location.pathname.startsWith('/programs') ? 'text-accent' : 'text-foreground/70 hover:text-foreground'
               )}
             >
               {aboutLabel}
@@ -219,13 +209,6 @@ Zora Robotics
                   className="block text-sm text-muted hover:text-accent transition-colors uppercase tracking-widest"
                 >
                   {language === 'en' ? 'About Us' : 'À Propos'}
-                </Link>
-                <Link
-                  to="/journey"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block text-sm text-muted hover:text-accent transition-colors uppercase tracking-widest"
-                >
-                  {language === 'en' ? 'Our Journey' : 'Notre Parcours'}
                 </Link>
                 <Link
                   to="/programs"

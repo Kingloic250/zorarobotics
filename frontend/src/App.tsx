@@ -6,7 +6,8 @@ import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { Home } from './pages/Home';
 import { AboutPage } from './pages/About';
-import { JourneyPage } from './pages/Journey';
+// "Our Journey" page disabled. To re-enable, restore this import and the /journey route below.
+// import { JourneyPage } from './pages/Journey';
 import { ProgramsPage } from './pages/Programs';
 import { SolutionsPage } from './pages/Solutions';
 import { RobotsPage } from './pages/Robots';
@@ -48,7 +49,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutPage />} />
-            <Route path="/journey" element={<JourneyPage />} />
+            {/* <Route path="/journey" element={<JourneyPage />} /> */}
             <Route path="/programs" element={<ProgramsPage />} />
             <Route path="/solutions" element={<SolutionsPage />} />
             <Route path="/robots" element={<RobotsPage />} />
