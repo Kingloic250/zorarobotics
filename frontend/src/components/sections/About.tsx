@@ -29,7 +29,6 @@ export const About = () => {
       leader2Role: 'Co-Founder',
       leader2Desc: 'Co-founder of Zora Robotics Ltd.',
       leader2Quote: '"Building Africa\'s robotics future."',
-      timelineTitle: 'Our Journey',
     },
     fr: {
       badge: 'Mission Principale // 01',
@@ -53,17 +52,10 @@ export const About = () => {
       leader2Role: 'Co-Fondateur',
       leader2Desc: 'Co-fondateur de Zora Robotics Ltd.',
       leader2Quote: '"Construire l\'avenir de la robotique en Afrique."',
-      timelineTitle: 'Notre Parcours',
     },
   };
 
   const c = content[language];
-
-  const timeline = [
-    { year: 'Jan 2019', en: 'Company founded as Robotical Africa Ltd', fr: 'Société fondée sous le nom de Robotical Africa Ltd' },
-    { year: 'Feb 2020', en: 'Rebranded to Zora Bots Africa Ltd', fr: 'Renommée Zora Bots Africa Ltd' },
-    { year: 'May 2023', en: 'Final rebrand to Zora Robotics Ltd', fr: 'Renommage final en Zora Robotics Ltd' },
-  ];
 
   return (
     <section id="about" className="py-24 relative overflow-hidden">
@@ -187,22 +179,6 @@ export const About = () => {
           </div>
         </div>
 
-        {/* Timeline */}
-        <div className="pt-10 border-t border-border">
-          <h3 className="text-2xl font-bold text-foreground mb-10 text-center uppercase tracking-wider">{c.timelineTitle}</h3>
-          <div className="flex flex-col md:flex-row items-start justify-between gap-8 overflow-x-auto relative">
-            <div className="hidden md:block absolute top-[39px] left-[5%] right-[5%] h-px bg-border z-0" />
-            {timeline.map((item) => (
-              <div key={item.year} className="flex flex-col items-center text-center min-w-[120px] relative z-10">
-                <span className="text-lg font-extrabold text-foreground mb-2">{item.year}</span>
-                <div className="w-1.5 h-1.5 bg-accent mb-3" />
-                <p className="text-[9px] font-mono text-muted-fg uppercase tracking-widest leading-relaxed max-w-[140px]">
-                  {language === 'en' ? item.en : item.fr}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );
